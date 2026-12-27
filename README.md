@@ -12,6 +12,12 @@ I enjoy uncovering hidden patterns, solving real-world problems and turning comp
 
 Outside the world of data, I'm a big music lover, a concert enthusiast and an amateur ice skater who's still mastering the art of staying upright. ⛸️
 
+## Portfolio
+
+Explore my projects, technical skills and professional experience.
+
+[![Portfolio](https://img.shields.io/badge/Visit%20My%20Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://miladnooraei.github.io/milad-portfolio/)
+
 ## Contact Me
 [![Email](https://img.shields.io/badge/Email-%23D14836.svg?logo=gmail&logoColor=white)](mailto:miladnooraiy0@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/milad-nooraei/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/milooo_rae)
 
