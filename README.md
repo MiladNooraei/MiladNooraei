@@ -1,11 +1,16 @@
 <p align="center">
-  <a href="https://github.com/MiladNooraei"><img src="https://readme-typing-svg.herokuapp.com?lines=Hi,+I'm+Milad!;Trying+to+become+Data+Scientist+|+Analyst+:);&center=true&width=500&height=50"></a>
+  <a href="https://github.com/MiladNooraei">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Milad!;Master+of+Data+Science;Turning+Data+into+Meaningful+Insights;Curiosity+Driven%2C+Data+Inspired" alt="Introduction" />
+  </a>
 </p>
 
 # About Me
-- **Master of Data Science** student at Monash University
-- Enthusiastic in **Data science and Analysis**
-- Also interested in **Music** and **Business Analytics**
+I'm a Master of Data Science graduate from Monash University with a background in Computer Engineering and a curiosity for all things data.
+
+I enjoy uncovering hidden patterns, solving real-world problems and turning complex datasets into stories that actually make sense. My interests span data analytics, machine learning and business intelligence.
+
+
+Outside the world of data, I'm a big music lover, a concert enthusiast and an amateur ice skater who's still mastering the art of staying upright. ⛸️
 
 ## Contact Me
 [![Email](https://img.shields.io/badge/Email-%23D14836.svg?logo=gmail&logoColor=white)](mailto:mnoo0018@student.monash.edu) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/milad-nooraei/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/milad_nooraiy)
@@ -19,7 +24,3 @@
 - ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
 - ![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white) 	![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 - ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-
-## GitHub Stats
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MiladNooraei&theme=react&hide_border=false&rank_icon=github&count_private=false)](https://github.com/MiladNooraei)
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MiladNooraei&hide_border=false&layout=compact&theme=react)
